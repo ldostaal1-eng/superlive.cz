@@ -1,0 +1,28 @@
+{
+  "tournaments": [],
+  "teams": [],
+  "elClasico": {
+    "rival1": "Rival 1",
+    "rival1Sub": "Bilance titulů",
+    "rival2": "Rival 2",
+    "rival2Sub": "Bilance titulů",
+    "scoreSummary": "0 : 0",
+    "scoreSub": "Přímé souboje v pavouku",
+    "rival1Wins": 0,
+    "draws": 0,
+    "rival2Wins": 0,
+    "matches": []
+  },
+  "ballonDor": [],
+  "transfers": [
+    {
+      "id": "tr_1796924991779",
+      "edition": "26",
+      "player": "CUCC",
+      "fromTeam": "CHE",
+      "toTeam": "RMA",
+      "detail": ""
+    }
+  ],
+  "players": []
+}
