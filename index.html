@@ -1956,18 +1956,33 @@
         /* ==========================================================================
            5. PŘESTUPOVÝ TRH (SESKUPENÝ PODLE ROČNÍKŮ + 3 SLOUPCE + DETAIL)
            ========================================================================== */
+        function extractSuperCupNumber(editionStr) {
+            if (!editionStr) return -1;
+            const match = String(editionStr).match(/(\d+)/);
+            return match ? parseInt(match[1], 10) : -1;
+        }
+
         function renderTransfers() {
             const container = document.getElementById('transfersContainer');
             if (!container) return;
             if (!appData.transfers) appData.transfers = [];
 
             const q = (document.getElementById('transferSearch')?.value || '').toLowerCase();
-            const filtered = appData.transfers.filter(tr =>
-                tr.player.toLowerCase().includes(q) ||
-                tr.fromTeam.toLowerCase().includes(q) ||
-                tr.toTeam.toLowerCase().includes(q) ||
-                tr.edition.toLowerCase().includes(q)
-            );
+            const filtered = appData.transfers
+                .map((tr, origIdx) => ({ tr, origIdx }))
+                .filter(({ tr }) =>
+                    (tr.player || '').toLowerCase().includes(q) ||
+                    (tr.fromTeam || '').toLowerCase().includes(q) ||
+                    (tr.toTeam || '').toLowerCase().includes(q) ||
+                    (tr.edition || '').toLowerCase().includes(q)
+                )
+                .sort((a, b) => {
+                    const numA = extractSuperCupNumber(a.tr.edition);
+                    const numB = extractSuperCupNumber(b.tr.edition);
+                    if (numB !== numA) return numB - numA;
+                    return a.origIdx - b.origIdx;
+                })
+                .map(({ tr }) => tr);
 
             if (filtered.length === 0) {
                 container.innerHTML = `
