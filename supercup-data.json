@@ -1572,7 +1572,304 @@
       }
     }
   ],
-  "transfers": [],
+  "transfers": [
+    {
+      "id": "tr_1797200890885",
+      "edition": "Super Cup 36",
+      "player": "Marc Cucurella",
+      "fromTeam": "Chelsea",
+      "toTeam": "Real Madrid",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797200911557",
+      "edition": "Super Cup 36",
+      "player": "Giovanni Di Lorenzo",
+      "fromTeam": "Neapol",
+      "toTeam": "AS Roma",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797200933902",
+      "edition": "Super Cup 36",
+      "player": "Anthony Gordon",
+      "fromTeam": "Newcastle",
+      "toTeam": "FC Barcelona",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797200971029",
+      "edition": "Super Cup 36",
+      "player": "Matteo Gabbia",
+      "fromTeam": "AC Milan",
+      "toTeam": "AS Roma",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201001149",
+      "edition": "Super Cup 36",
+      "player": "Jordan Pickford",
+      "fromTeam": "Everton",
+      "toTeam": "1. FC Köln",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201013772",
+      "edition": "Super Cup 36",
+      "player": "Nico Williams",
+      "fromTeam": "Athletic Bilbao",
+      "toTeam": "Bayern",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201104846",
+      "edition": "Super Cup 37",
+      "player": "Arda Güler",
+      "fromTeam": "Real Madrid",
+      "toTeam": "Mainz",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201122540",
+      "edition": "Super Cup 37",
+      "player": "Scott McTominay",
+      "fromTeam": "Neapol",
+      "toTeam": "Real Madrid",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201143179",
+      "edition": "Super Cup 37",
+      "player": "Diogo Costa",
+      "fromTeam": "FC Porto",
+      "toTeam": "Bayern",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201161099",
+      "edition": "Super Cup 37",
+      "player": "Iñaki Williams",
+      "fromTeam": "Athletic Bilbao",
+      "toTeam": "1. FC Köln",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201188563",
+      "edition": "Super Cup 37",
+      "player": "Pedro Porro",
+      "fromTeam": "Tottenham",
+      "toTeam": "FC Barcelona",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201224715",
+      "edition": "Super Cup 38",
+      "player": "Robert Lewandowski",
+      "fromTeam": "FC Barcelona",
+      "toTeam": "Mainz",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201244211",
+      "edition": "Super Cup 38",
+      "player": "Alessandro Buongiorno",
+      "fromTeam": "Neapol",
+      "toTeam": "Chelsea",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201264443",
+      "edition": "Super Cup 38",
+      "player": "Gavi",
+      "fromTeam": "FC Barcelona",
+      "toTeam": "1. FC Köln",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201285299",
+      "edition": "Super Cup 38",
+      "player": "Miguel Gutiérrez",
+      "fromTeam": "Neapol",
+      "toTeam": "Chelsea",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201316210",
+      "edition": "Super Cup 38",
+      "player": "Julián Álvarez",
+      "fromTeam": "Atletico Madrid",
+      "toTeam": "PSG",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201332938",
+      "edition": "Super Cup 38",
+      "player": "Julián Álvarez",
+      "fromTeam": "PSG",
+      "toTeam": "FC Barcelona",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201415066",
+      "edition": "Super Cup 38",
+      "player": "Rafael Leão",
+      "fromTeam": "AC Milan",
+      "toTeam": "Chelsea",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201452433",
+      "edition": "Super Cup 38",
+      "player": "Gonçalo Ramos",
+      "fromTeam": "PSG",
+      "toTeam": "Atletico Madrid",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201471065",
+      "edition": "Super Cup 38",
+      "player": "Ferran Torres",
+      "fromTeam": "FC Barcelona",
+      "toTeam": "PSG",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201495169",
+      "edition": "Super Cup 38",
+      "player": "Ademola Lookman",
+      "fromTeam": "Atletico Madrid",
+      "toTeam": "Bayern",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201517201",
+      "edition": "Super Cup 38",
+      "player": "Lautaro Martínez",
+      "fromTeam": "Inter Milan",
+      "toTeam": "Bayern",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201539201",
+      "edition": "Super Cup 38",
+      "player": "Christian Pulišić",
+      "fromTeam": "AC Milán",
+      "toTeam": "Inter Milán",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201559448",
+      "edition": "Super Cup 41",
+      "player": "Harry Kane",
+      "fromTeam": "Bayern",
+      "toTeam": "Tottenham",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201589504",
+      "edition": "Super Cup 41",
+      "player": "Adrien Rabiot",
+      "fromTeam": "AC Milan",
+      "toTeam": "PSG",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201617168",
+      "edition": "Super Cup 41",
+      "player": "Mohamed Salah",
+      "fromTeam": "Liverpool",
+      "toTeam": "Real Madrid",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201716911",
+      "edition": "Super Cup 52",
+      "player": "Lamine Yamal",
+      "fromTeam": "FC Barcelona",
+      "toTeam": "PSG",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201752017",
+      "edition": "Super Cup 52",
+      "player": "Ferran Torres",
+      "fromTeam": "PSG",
+      "toTeam": "Manchester United",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201788697",
+      "edition": "Super Cup 52",
+      "player": "Désiré Doué",
+      "fromTeam": "PSG",
+      "toTeam": "FC Barcelona",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201818847",
+      "edition": "Super Cup 52",
+      "player": "Mbeumo",
+      "fromTeam": "Manchester United",
+      "toTeam": "PSG",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201842119",
+      "edition": "Super Cup 52",
+      "player": "Diomande",
+      "fromTeam": "RB Leipzig",
+      "toTeam": "Bayern",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797201913494",
+      "edition": "Super Cup 52",
+      "player": "Chevalier",
+      "fromTeam": "PSG",
+      "toTeam": "Mainz",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797202116669",
+      "edition": "Super Cup 57",
+      "player": "Ladislav Krejčí",
+      "fromTeam": "Wolves",
+      "toTeam": "Slavia Praha",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797202152644",
+      "edition": "Super Cup 57",
+      "player": "Pavel Šulc",
+      "fromTeam": "Lyon",
+      "toTeam": "Slavia Praha",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797202186564",
+      "edition": "Super Cup 57",
+      "player": "Patrik Schick",
+      "fromTeam": "Leverkussen",
+      "toTeam": "Mainz",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797202253851",
+      "edition": "Super Cup 50",
+      "player": "Diogo Costa",
+      "fromTeam": "Bayern",
+      "toTeam": "1.FC Köln",
+      "detail": ""
+    },
+    {
+      "id": "tr_1797202332547",
+      "edition": "Super Cup 50",
+      "player": "Jordan Pickford",
+      "fromTeam": "1.FC Köln",
+      "toTeam": "Real Betis",
+      "detail": ""
+    }
+  ],
   "players": [
     {
       "id": "pl_1797015582129",
