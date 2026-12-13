@@ -1,0 +1,1867 @@
+{
+  "tournaments": [
+    {
+      "id": "t_1796925482632",
+      "name": "Super Cup 1",
+      "isBonus": false,
+      "podium": {
+        "first": "Liverpool",
+        "second": "Viktoria Plzeň",
+        "third": "1. FC Köln",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "1.FC Köln",
+              "s1": "3/8",
+              "t2": "Newcastle",
+              "s2": "1 / 0",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "0 / 4",
+              "t2": "Wolfsburg",
+              "s2": "1 / 2",
+              "winner": 1
+            },
+            {
+              "t1": "Viktoria Plzeň",
+              "s1": "5 / 7",
+              "t2": "AS Řím",
+              "s2": "1 / 6",
+              "winner": 1
+            },
+            {
+              "t1": "OGC Nice",
+              "s1": "3 / 4",
+              "t2": "Villarreal",
+              "s2": "3 / 3",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "1.FC Köln",
+              "s1": "5 / 4",
+              "t2": "Liverpool",
+              "s2": "5 / 6",
+              "winner": 2
+            },
+            {
+              "t1": "Viktoria Plzeň",
+              "s1": "5 / 8",
+              "t2": "OGC Nice",
+              "s2": "3 / 0",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "Liverpool",
+              "s1": "",
+              "t2": "Viktoria Plzeň",
+              "s2": "",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1796925778125",
+      "name": "Super Cup 2",
+      "isBonus": false,
+      "podium": {
+        "first": "1. FC Köln",
+        "second": "Girona FC",
+        "third": "Chelsea",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "Man. United",
+              "s1": "4",
+              "t2": "Sevilla",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Girona FC",
+              "s1": "7",
+              "t2": "Aston Villa",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "Newcastle",
+              "s1": "2",
+              "t2": "1. FC Köln",
+              "s2": "8",
+              "winner": 2
+            },
+            {
+              "t1": "VfL Wolfsburg",
+              "s1": "2",
+              "t2": "Chelsea",
+              "s2": "4",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "Man. United",
+              "s1": "1",
+              "t2": "Girona FC",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "7",
+              "t2": "Chelsea",
+              "s2": "6",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "Girona FC",
+              "s1": "1",
+              "t2": "1. FC Köln",
+              "s2": "8",
+              "winner": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1796995846493",
+      "name": "Super Cup 3",
+      "isBonus": false,
+      "podium": {
+        "first": "1. FC Köln",
+        "second": "Slavia Praha",
+        "third": "Newcastle",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "Newcastle",
+              "s1": "5",
+              "t2": "FC Kodaň",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "Young Boys",
+              "s1": "9 (P)",
+              "t2": "Chelsea",
+              "s2": "8",
+              "winner": 1
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "10",
+              "t2": "Athletic Bilbao",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Dortmund",
+              "s1": "1",
+              "t2": "Club Brugge",
+              "s2": "3",
+              "winner": 2
+            },
+            {
+              "t1": "Slavia Praha",
+              "s1": "4",
+              "t2": "Leverkusen",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "Galatasaray",
+              "s1": "6",
+              "t2": "Monaco",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Basaksehir",
+              "s1": "4",
+              "t2": "Brentford",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Man. United",
+              "s1": "2",
+              "t2": "Girona",
+              "s2": "3",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "Newcastle",
+              "s1": "6",
+              "t2": "Young Boys",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "7 (P)",
+              "t2": "Club Brugge",
+              "s2": "6",
+              "winner": 1
+            },
+            {
+              "t1": "Slavia Praha",
+              "s1": "7",
+              "t2": "Galatasaray",
+              "s2": "6",
+              "winner": 1
+            },
+            {
+              "t1": "Brentford",
+              "s1": "6",
+              "t2": "Girona",
+              "s2": "1",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "Newcastle",
+              "s1": "1",
+              "t2": "1. FC Köln",
+              "s2": "7",
+              "winner": 2
+            },
+            {
+              "t1": "Slavia Praha",
+              "s1": "9",
+              "t2": "Brentford",
+              "s2": "0",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "1. FC Köln",
+              "s1": "5",
+              "t2": "Slavia Praha",
+              "s2": "3",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1796996343225",
+      "name": "Super Cup 4",
+      "isBonus": false,
+      "podium": {
+        "first": "1. FC Köln",
+        "second": "Ajax",
+        "third": "Slavia Praha",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "1. FC Köln",
+              "s1": "5",
+              "t2": "Chelsea",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Sparta Praha",
+              "s1": "4",
+              "t2": "Club Brugge",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Slavia Praha",
+              "s1": "6",
+              "t2": "Liverpool",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Dortmund",
+              "s1": "1",
+              "t2": "Bodø/Glimt",
+              "s2": "2",
+              "winner": 2
+            },
+            {
+              "t1": "Newcastle",
+              "s1": "0",
+              "t2": "Galatasaray",
+              "s2": "2",
+              "winner": 2
+            },
+            {
+              "t1": "Leverkusen",
+              "s1": "3",
+              "t2": "Athletic Bilbao",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "Crystal Palace",
+              "s1": "9",
+              "t2": "Sporting CP",
+              "s2": "6",
+              "winner": 1
+            },
+            {
+              "t1": "Juventus",
+              "s1": "2",
+              "t2": "Ajax",
+              "s2": "3",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "1. FC Köln",
+              "s1": "3",
+              "t2": "Club Brugge",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Slavia Praha",
+              "s1": "7 (P)",
+              "t2": "Bodø/Glimt",
+              "s2": "6",
+              "winner": 1
+            },
+            {
+              "t1": "Galatasaray",
+              "s1": "2",
+              "t2": "Athletic Bilbao",
+              "s2": "3",
+              "winner": 2
+            },
+            {
+              "t1": "Crystal Palace",
+              "s1": "0",
+              "t2": "Ajax",
+              "s2": "6",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "1. FC Köln",
+              "s1": "2",
+              "t2": "Slavia Praha",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Athletic Bilbao",
+              "s1": "2",
+              "t2": "Ajax",
+              "s2": "3",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "1. FC Köln",
+              "s1": "5",
+              "t2": "Ajax",
+              "s2": "3",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1796996610007",
+      "name": "Super Cup 5",
+      "isBonus": false,
+      "podium": {
+        "first": "PSG",
+        "second": "1. FC Köln",
+        "third": "Liverpool",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "RB Leipzig",
+              "s1": "5",
+              "t2": "Getafe",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "4",
+              "t2": "Sparta Praha",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "8",
+              "t2": "Slavia Praha",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Athletic Bilbao",
+              "s1": "9",
+              "t2": "Galatasaray",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "5",
+              "t2": "Juventus",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "4",
+              "t2": "PSV",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "Benfica",
+              "s1": "7",
+              "t2": "Tottenham",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Chelsea",
+              "s1": "5",
+              "t2": "Lille",
+              "s2": "4",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "RB Leipzig",
+              "s1": "3",
+              "t2": "PSG",
+              "s2": "4 (P)",
+              "winner": 2
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "3",
+              "t2": "Athletic Bilbao",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "2",
+              "t2": "Milano FC",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Benfica",
+              "s1": "3",
+              "t2": "Chelsea",
+              "s2": "4",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "PSG",
+              "s1": "6",
+              "t2": "Liverpool",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "2",
+              "t2": "Chelsea",
+              "s2": "0",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "PSG",
+              "s1": "6",
+              "t2": "1. FC Köln",
+              "s2": "3",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1796996861629",
+      "name": "Super Cup 6",
+      "isBonus": false,
+      "podium": {
+        "first": "RB Leipzig",
+        "second": "Chelsea",
+        "third": "-",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "Chelsea",
+              "s1": "4",
+              "t2": "Celtic",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "SSC Neapol",
+              "s1": "4",
+              "t2": "1. FC Köln",
+              "s2": "9",
+              "winner": 2
+            },
+            {
+              "t1": "Sparta Praha",
+              "s1": "3",
+              "t2": "FC Barcelona",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "FC Porto",
+              "s1": "3",
+              "t2": "Milano FC",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "2",
+              "t2": "Strasbourg",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Brighton",
+              "s1": "4",
+              "t2": "Leverkusen",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "4",
+              "t2": "RB Leipzig",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "5",
+              "t2": "PSV",
+              "s2": "0",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "Chelsea",
+              "s1": "3",
+              "t2": "1. FC Köln",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "FC Barcelona",
+              "s1": "1",
+              "t2": "FC Porto",
+              "s2": "2",
+              "winner": 2
+            },
+            {
+              "t1": "PSG",
+              "s1": "6",
+              "t2": "Leverkusen",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "RB Leipzig",
+              "s1": "5",
+              "t2": "Club Brugge",
+              "s2": "4",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "Chelsea",
+              "s1": "3",
+              "t2": "FC Porto",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "2",
+              "t2": "RB Leipzig",
+              "s2": "6",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "Chelsea",
+              "s1": "0",
+              "t2": "RB Leipzig",
+              "s2": "5",
+              "winner": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1796998554096",
+      "name": "Super Cup 7",
+      "isBonus": false,
+      "podium": {
+        "first": "Sparta Praha",
+        "second": "Neapol",
+        "third": "1. FC Köln",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "Ajax",
+              "s1": "3",
+              "t2": "Arsenal",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "RB Leipzig",
+              "s1": "4",
+              "t2": "Sparta Praha",
+              "s2": "7",
+              "winner": 2
+            },
+            {
+              "t1": "West Ham",
+              "s1": "9",
+              "t2": "Leverkusen",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "FC Barcelona",
+              "s1": "2",
+              "t2": "Bodø/Glimt",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "1",
+              "t2": "Milano FC",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Chelsea",
+              "s1": "1",
+              "t2": "1. FC Köln",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "SSC Neapol",
+              "s1": "14",
+              "t2": "Liverpool",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "8",
+              "t2": "Malmö FF",
+              "s2": "2",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "Arsenal",
+              "s1": "2",
+              "t2": "Sparta Praha",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "West Ham",
+              "s1": "2",
+              "t2": "FC Barcelona",
+              "s2": "6",
+              "winner": 2
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "3",
+              "t2": "1. FC Köln",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "SSC Neapol",
+              "s1": "5",
+              "t2": "PSG",
+              "s2": "4",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "Sparta Praha",
+              "s1": "3",
+              "t2": "FC Barcelona",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "1. FC Köln",
+              "s1": "6",
+              "t2": "Neapol",
+              "s2": "7 (P)",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "Sparta Praha",
+              "s1": "4",
+              "t2": "Neapol",
+              "s2": "3",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1797003699634",
+      "name": "Super Cup 8",
+      "isBonus": false,
+      "podium": {
+        "first": "Bodø/Glimt",
+        "second": "KRC Genk",
+        "third": "Club Brugge",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "KRC Genk",
+              "s1": "7 (P)",
+              "t2": "Chelsea",
+              "s2": "6",
+              "winner": 1
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "4",
+              "t2": "Inter Miami",
+              "s2": "5 (P)",
+              "winner": 2
+            },
+            {
+              "t1": "Alavés",
+              "s1": "10",
+              "t2": "SSC Neapol",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "7",
+              "t2": "1. FC Köln",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "4",
+              "t2": "FC Barcelona",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "RB Leipzig",
+              "s1": "6",
+              "t2": "Sparta Praha",
+              "s2": "7",
+              "winner": 2
+            },
+            {
+              "t1": "Bodø/Glimt",
+              "s1": "7",
+              "t2": "Liverpool",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "Arsenal",
+              "s1": "8 (P)",
+              "t2": "West Ham",
+              "s2": "7",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "KRC Genk",
+              "s1": "5",
+              "t2": "Inter Miami",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Alavés",
+              "s1": "7",
+              "t2": "PSG",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "4",
+              "t2": "Sparta Praha",
+              "s2": "2",
+              "winner": 1
+            },
+            {
+              "t1": "Bodø/Glimt",
+              "s1": "5",
+              "t2": "Arsenal",
+              "s2": "1",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "KRC Genk",
+              "s1": "3",
+              "t2": "Alavés",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "4",
+              "t2": "Bodø/Glimt",
+              "s2": "6",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "KRC Genk",
+              "s1": "1",
+              "t2": "Bodø/Glimt",
+              "s2": "8",
+              "winner": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1797003992863",
+      "name": "Super Cup 9",
+      "isBonus": false,
+      "podium": {
+        "first": "PSG",
+        "second": "Liverpool",
+        "third": "Milano FC",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "FC Barcelona",
+              "s1": "4",
+              "t2": "KRC Genk",
+              "s2": "5 (P)",
+              "winner": 2
+            },
+            {
+              "t1": "AC Sparta",
+              "s1": "3",
+              "t2": "PSG",
+              "s2": "6",
+              "winner": 2
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "3",
+              "t2": "1. FC Köln",
+              "s2": "2",
+              "winner": 1
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "4",
+              "t2": "Real Madrid",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "5",
+              "t2": "FK Bodø/Glimt",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Newcastle",
+              "s1": "0",
+              "t2": "Arsenal",
+              "s2": "2",
+              "winner": 2
+            },
+            {
+              "t1": "Bayern",
+              "s1": "13",
+              "t2": "Neapol",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Al Nassr",
+              "s1": "7",
+              "t2": "Chelsea",
+              "s2": "2",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "KRC Genk",
+              "s1": "5",
+              "t2": "PSG",
+              "s2": "6 (P)",
+              "winner": 2
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "9",
+              "t2": "Club Brugge",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "5",
+              "t2": "Arsenal",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Bayern",
+              "s1": "0",
+              "t2": "Al Nassr",
+              "s2": "4",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "PSG",
+              "s1": "3",
+              "t2": "Milano FC",
+              "s2": "2",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "7",
+              "t2": "Al Nassr",
+              "s2": "5",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "PSG",
+              "s1": "2",
+              "t2": "Liverpool",
+              "s2": "1",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1797032711911",
+      "name": "Super Cup 10",
+      "isBonus": false,
+      "podium": {
+        "first": "FC Barcelona",
+        "second": "Milano FC",
+        "third": "1.FC Köln",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "16-finále",
+          "matches": [
+            {
+              "t1": "PSV",
+              "s1": "6",
+              "t2": "Man. City",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "8",
+              "t2": "Marseille",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "Nottingham",
+              "s1": "2",
+              "t2": "FC Barcelona",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Inter Milán",
+              "s1": "6",
+              "t2": "Slavia Praha",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Sparta Praha",
+              "s1": "10",
+              "t2": "Leverkussen",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Chelsea",
+              "s1": "7",
+              "t2": "Brighton",
+              "s2": "8 (P)",
+              "winner": 2
+            },
+            {
+              "t1": "KRC Genk",
+              "s1": "6",
+              "t2": "Arsenal",
+              "s2": "5",
+              "winner": 1
+            },
+            {
+              "t1": "Tottenham",
+              "s1": "4",
+              "t2": "Bodø/Glimt",
+              "s2": "6",
+              "winner": 2
+            },
+            {
+              "t1": "West Ham",
+              "s1": "6",
+              "t2": "Dortmund",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "4",
+              "t2": "Paris FC",
+              "s2": "2",
+              "winner": 1
+            },
+            {
+              "t1": "Club Brugge",
+              "s1": "4",
+              "t2": "Real Madrid",
+              "s2": "6",
+              "winner": 2
+            },
+            {
+              "t1": "Bayern",
+              "s1": "3",
+              "t2": "Newcastle",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "1.FC Köln",
+              "s1": "5",
+              "t2": "Juventus",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "0",
+              "t2": "SSC Neapol",
+              "s2": "3",
+              "winner": 2
+            },
+            {
+              "t1": "Ajax",
+              "s1": "3",
+              "t2": "Atl. Madird",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "Athletic Bilbao",
+              "s1": "1",
+              "t2": "Celtic",
+              "s2": "4",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Osmifinále",
+          "matches": [
+            {
+              "t1": "PSV",
+              "s1": "4",
+              "t2": "Liverpool",
+              "s2": "7",
+              "winner": 2
+            },
+            {
+              "t1": "FC Barcelona",
+              "s1": "5",
+              "t2": "Inter Milán",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "Sparta Praha",
+              "s1": "3",
+              "t2": "Brighton",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "KRC Genk",
+              "s1": "2",
+              "t2": "Bodø/Glimt",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "West Ham",
+              "s1": "3",
+              "t2": "Milano FC",
+              "s2": "4",
+              "winner": 2
+            },
+            {
+              "t1": "Real Madrid",
+              "s1": "4",
+              "t2": "Newcastle",
+              "s2": "3",
+              "winner": 1
+            },
+            {
+              "t1": "1.FC Köln",
+              "s1": "7",
+              "t2": "SSC Neapol",
+              "s2": "2",
+              "winner": 1
+            },
+            {
+              "t1": "Atl. Madird",
+              "s1": "1",
+              "t2": "Celtic",
+              "s2": "3",
+              "winner": 2
+            }
+          ]
+        },
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "Liverpool",
+              "s1": "1",
+              "t2": "FC Barcelona",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Brighton",
+              "s1": "1",
+              "t2": "Bodø/Glimt",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "5",
+              "t2": "Real Madrid",
+              "s2": "1",
+              "winner": 1
+            },
+            {
+              "t1": "1.FC Köln",
+              "s1": "6",
+              "t2": "Celtic",
+              "s2": "1",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "FC Barcelona",
+              "s1": "8",
+              "t2": "Bodø/Glimt",
+              "s2": "2",
+              "winner": 1
+            },
+            {
+              "t1": "Milano FC",
+              "s1": "5",
+              "t2": "1.FC Köln",
+              "s2": "4",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "FC Barcelona",
+              "s1": "5 / 0",
+              "t2": "Milano FC",
+              "s2": "1 / 3",
+              "winner": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t_1797033951754",
+      "name": "BONUS 1",
+      "isBonus": true,
+      "podium": {
+        "first": "FC Barcelona",
+        "second": "1.FC Köln",
+        "third": "PSG",
+        "mvpPlayer": "",
+        "mvpTeam": ""
+      },
+      "prelimMatches": [],
+      "rounds": [
+        {
+          "name": "Čtvrtfinále",
+          "matches": [
+            {
+              "t1": "1.FC Köln",
+              "s1": "",
+              "t2": "",
+              "s2": "0",
+              "winner": 1
+            },
+            {
+              "t1": "Liverpool",
+              "s1": "2",
+              "t2": "Sparta Praha",
+              "s2": "5",
+              "winner": 2
+            },
+            {
+              "t1": "FC Barcelona",
+              "s1": "7",
+              "t2": "RB Leipzig",
+              "s2": "4",
+              "winner": 1
+            },
+            {
+              "t1": "PSG",
+              "s1": "5",
+              "t2": "Bodø/Glimt",
+              "s2": "2",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Semifinále",
+          "matches": [
+            {
+              "t1": "1.FC Köln",
+              "s1": "5 / 7",
+              "t2": "Sparta Praha",
+              "s2": "0 / 3",
+              "winner": 1
+            },
+            {
+              "t1": "FC Barcelona",
+              "s1": "4 / 3",
+              "t2": "PSG",
+              "s2": "4 / 2",
+              "winner": 1
+            }
+          ]
+        },
+        {
+          "name": "Finále",
+          "matches": [
+            {
+              "t1": "1.FC Köln",
+              "s1": "5 / 5",
+              "t2": "FC Barcelona",
+              "s2": "4 / 13",
+              "winner": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": "tm_vv1n3bz",
+      "name": "Liverpool",
+      "gold": 1,
+      "silver": 1,
+      "bronze": 1,
+      "bonus": 0
+    },
+    {
+      "id": "tm_5b8oaqv",
+      "name": "Viktoria Plzeň",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_dnwoi1f",
+      "name": "1. FC Köln",
+      "gold": 3,
+      "silver": 1,
+      "bronze": 2,
+      "bonus": 0
+    },
+    {
+      "id": "tm_769hbqa",
+      "name": "Girona FC",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_7k10m6t",
+      "name": "Chelsea",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 1,
+      "bonus": 0
+    },
+    {
+      "id": "tm_4fylqgi",
+      "name": "Slavia Praha",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 1,
+      "bonus": 0
+    },
+    {
+      "id": "tm_ylo5bha",
+      "name": "Newcastle",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1,
+      "bonus": 0
+    },
+    {
+      "id": "tm_9fsg44k",
+      "name": "Ajax",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_pviunct",
+      "name": "PSG",
+      "gold": 2,
+      "silver": 0,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_q4okt89",
+      "name": "RB Leipzig",
+      "gold": 1,
+      "silver": 0,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_ybai58t",
+      "name": "Sparta Praha",
+      "gold": 1,
+      "silver": 0,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_5m04yos",
+      "name": "Neapol",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_s346xj3",
+      "name": "Bodø/Glimt",
+      "gold": 1,
+      "silver": 0,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_8qdopdm",
+      "name": "KRC Genk",
+      "gold": 0,
+      "silver": 1,
+      "bronze": 0,
+      "bonus": 0
+    },
+    {
+      "id": "tm_qapi0eh",
+      "name": "Club Brugge",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1,
+      "bonus": 0
+    },
+    {
+      "id": "tm_u3n5hh1",
+      "name": "Milano FC",
+      "gold": 0,
+      "silver": 0,
+      "bronze": 1,
+      "bonus": 0
+    }
+  ],
+  "elClasico": {
+    "rival1": "FC Barcelona",
+    "rival1Sub": "Bilance titulů",
+    "rival2": "1.FC Köln",
+    "rival2Sub": "Bilance titulů",
+    "scoreSummary": "0 : 0",
+    "scoreSub": "Přímé souboje v pavouku",
+    "rival1Wins": 0,
+    "draws": 0,
+    "rival2Wins": 0,
+    "matches": []
+  },
+  "ballonDor": [
+    {
+      "id": "bd_1796997651695",
+      "decade": "43-50",
+      "first": {
+        "player": "Neymar Jr.",
+        "number": "99",
+        "team": "Mainz",
+        "note": "3x titul, 3x MVP, 99 G/A"
+      },
+      "second": {
+        "player": "Williams",
+        "number": "",
+        "team": "1. FC Köln",
+        "note": "1x titul, 1x MVP, 74G/A"
+      },
+      "third": {
+        "player": "Endrick",
+        "number": "10",
+        "team": "Real Betis",
+        "note": "65 G/A"
+      },
+      "topScorer": {
+        "player": "Neymar Jr.",
+        "team": "Mainz",
+        "goals": "61"
+      },
+      "topAssister": {
+        "player": "Neymar Jr.",
+        "team": "Mainz",
+        "assists": "38"
+      }
+    }
+  ],
+  "transfers": [],
+  "players": [
+    {
+      "id": "pl_1797015582129",
+      "name": "Williams",
+      "team": "1. FC Köln",
+      "goals": 91,
+      "assists": 38
+    },
+    {
+      "id": "pl_1797015628601",
+      "name": "Neymar Jr.",
+      "team": "Mainz",
+      "goals": 66,
+      "assists": 41
+    },
+    {
+      "id": "pl_1797015691192",
+      "name": "Endrick",
+      "team": "Real Betis",
+      "goals": 50,
+      "assists": 29
+    },
+    {
+      "id": "pl_1797015747752",
+      "name": "El Mala",
+      "team": "1. FC Köln",
+      "goals": 39,
+      "assists": 40
+    },
+    {
+      "id": "pl_1797015976614",
+      "name": "Gavi",
+      "team": "1. FC Köln",
+      "goals": 39,
+      "assists": 39
+    },
+    {
+      "id": "pl_1797016052557",
+      "name": "Adeyemi",
+      "team": "Dortmund",
+      "goals": 37,
+      "assists": 39
+    },
+    {
+      "id": "pl_1797016086709",
+      "name": "Felix",
+      "team": "Mainz",
+      "goals": 36,
+      "assists": 29
+    },
+    {
+      "id": "pl_1797016117477",
+      "name": "Mbappe",
+      "team": "Real Madrid",
+      "goals": 50,
+      "assists": 11
+    },
+    {
+      "id": "pl_1797016196212",
+      "name": "Guirassy",
+      "team": "Dortmund",
+      "goals": 41,
+      "assists": 17
+    },
+    {
+      "id": "pl_1797016258076",
+      "name": "Raphinha",
+      "team": "FC Barcelona",
+      "goals": 33,
+      "assists": 17
+    },
+    {
+      "id": "pl_1797016282996",
+      "name": "Guler",
+      "team": "Mainz",
+      "goals": 14,
+      "assists": 31
+    },
+    {
+      "id": "pl_1797016330275",
+      "name": "Alvarez",
+      "team": "FC Barcelona",
+      "goals": 29,
+      "assists": 12
+    },
+    {
+      "id": "pl_1797016358003",
+      "name": "Martinez",
+      "team": "Bayern",
+      "goals": 28,
+      "assists": 13
+    },
+    {
+      "id": "pl_1797016428659",
+      "name": "Lamine Yamal",
+      "team": "PSG",
+      "goals": 26,
+      "assists": 15
+    },
+    {
+      "id": "pl_1797016469506",
+      "name": "Haaland",
+      "team": "Manchester City",
+      "goals": 29,
+      "assists": 10
+    },
+    {
+      "id": "pl_1797016494962",
+      "name": "Dembele",
+      "team": "PSG",
+      "goals": 26,
+      "assists": 13
+    },
+    {
+      "id": "pl_1797016520242",
+      "name": "Antony",
+      "team": "Real Betis",
+      "goals": 19,
+      "assists": 19
+    },
+    {
+      "id": "pl_1797016554209",
+      "name": "Brandt",
+      "team": "Dortmund",
+      "goals": 18,
+      "assists": 19
+    },
+    {
+      "id": "pl_1797016585865",
+      "name": "Castro-Montes",
+      "team": "1. FC Köln",
+      "goals": 7,
+      "assists": 25
+    },
+    {
+      "id": "pl_1797016636865",
+      "name": "Isak",
+      "team": "Liverpool",
+      "goals": 26,
+      "assists": 4
+    },
+    {
+      "id": "pl_1797016677864",
+      "name": "Bellingham",
+      "team": "Real Madrid",
+      "goals": 16,
+      "assists": 14
+    },
+    {
+      "id": "pl_1797016716568",
+      "name": "Gyokeres",
+      "team": "Arsenal",
+      "goals": 21,
+      "assists": 8
+    },
+    {
+      "id": "pl_1797016738536",
+      "name": "Foden",
+      "team": "Manchester City",
+      "goals": 14,
+      "assists": 12
+    },
+    {
+      "id": "pl_1797016765152",
+      "name": "Šulc",
+      "team": "Lyon",
+      "goals": 13,
+      "assists": 11
+    },
+    {
+      "id": "pl_1797016789392",
+      "name": "Kane",
+      "team": "Tottenham",
+      "goals": 16,
+      "assists": 6
+    },
+    {
+      "id": "pl_1797016810607",
+      "name": "SIlva",
+      "team": "Dortmund",
+      "goals": 15,
+      "assists": 6
+    },
+    {
+      "id": "pl_1797016832263",
+      "name": "Musiala",
+      "team": "Bayern",
+      "goals": 12,
+      "assists": 9
+    },
+    {
+      "id": "pl_1797016862671",
+      "name": "Abde",
+      "team": "Real Betis",
+      "goals": 4,
+      "assists": 17
+    },
+    {
+      "id": "pl_1797016890943",
+      "name": "Moreno",
+      "team": "Villarreal",
+      "goals": 12,
+      "assists": 8
+    },
+    {
+      "id": "pl_1797016906799",
+      "name": "Simons",
+      "team": "Tottenham",
+      "goals": 9,
+      "assists": 10
+    }
+  ]
+}
